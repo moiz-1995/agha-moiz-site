@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://moiz-1995.github.io/agha-moiz-site/sitemap-index.xml
